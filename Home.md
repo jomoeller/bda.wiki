@@ -1,2 +1,2 @@
 Welcome to the bda wiki!
-TEst
+I will publish some examples how to use the BDA soon.
