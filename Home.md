@@ -28,7 +28,7 @@ I would be very pleased if you report any compatibility problems!
     git clone https://github.com/jomoeller/bda.git /path/to/bda
 
 #### Using the BDA
-The usage of the BDA script is very simple. On Linux it is invoked, as follows:
+The usage of the BDA script is very simple. On Linux it is invoked, as follows:  
     ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py  
 where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section.
 
