@@ -32,10 +32,12 @@ The usage of the BDA script is very simple. In the simplest case the BDA is invo
 
     /path/to/ovito/bin/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
 
-where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section. Here, CONFIG stands for an arbitrary atomistic configuration, which is supported by OVITO.
+where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section. Here, `CONFIG` stands for an arbitrary atomistic configuration, which is supported by OVITO.
 On Mac, the BDA is started as follows:
 
     /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
+
+The option `-c` (or `--config`) is the only argument that needs to be passed to the script. It can be either a single file or a list of files, e.g., `*.xyz`
 
 #### Example
 
