@@ -30,7 +30,7 @@ If you used the BDA method to analyze your simulation results, please cite the B
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://dx.doi.org/10.1016/j.mex.2016.03.013
 
 #### Acknowledgements
-The author greatfully acknowledges the supervision and support by (Prof. Erik Bitzek)[http://www.gmp.ww.uni-erlangen.de/people_show.php?id_p=17].
+The author greatfully acknowledges the supervision and support by [Prof. Dr. Erik Bitzek](http://www.gmp.ww.uni-erlangen.de/people_show.php?id_p=17).
 
 
 ****************************************************************************************
