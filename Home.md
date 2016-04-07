@@ -15,7 +15,7 @@ In its current implementation, the BDA is a Python script that uses the scriptin
 The BDA Python script only needs OVITO to be installed on the system. 
 The current version of the BDA was tested with the following operating systems:
 * openSuSE 13.1 Linux
-* Mac OS X 10.10.5 Yosemite
+* Mac OS X 10.10.5 Yosemite  
 I'm happy to receive your reports on how it works (or not) on other OS/distributions!
 
 #### Compatibility with OVITO versions
