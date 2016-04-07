@@ -37,8 +37,25 @@ On Mac, the BDA is started as follows:
 
     /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
 
-The option `-c` (or `--config`) is the only argument that needs to be passed to the script. It can be either a single file or a list of files, e.g., `*.xyz`
+The option `-c` (or `--config`) is the only argument that needs to be passed to the script. It can be either a single file or a list of files, e.g., `*.xyz`.
 
+A complete list of arguments is printed if the BDA script is invoked with the `-h` or `--help` option:
+
+    -c CONFIG [CONFIG ...], --config CONFIG [CONFIG ...]
+                        Atomistic configuration(s) in IMD format
+    -b X Y Z, --boundary-conditions X Y Z
+                        Boundary conditions (0:free|1:periodic)
+    -a LATTICE_PARAMETER, --lattice-parameter LATTICE_PARAMETER
+                        BCC Lattice parameter
+    -p POTENTIAL, --potential POTENTIAL
+                        Potential
+    -r BOUNDARY_REGION, --boundary-region BOUNDARY_REGION
+                        Regions to cut away from non-periodic boundaries
+                        (default: 5)
+    -i, --include-perfect
+                        Include perfect lattice atoms in exported files
+    -k, --keep-unidentified
+                        Keep unidentified and do no optimization loops
 #### Example
 
 #### Citing the BDA
