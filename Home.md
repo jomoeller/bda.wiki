@@ -36,8 +36,8 @@ The usage of the BDA script is very simple. In the simplest case the BDA is invo
 
     /path/to/ovito/bin/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
 
-where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section. Here, `CONFIG` stands for an arbitrary atomistic configuration, which is supported by OVITO.
-On Mac, the BDA is started as follows:
+where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section on compatibility. Here, `CONFIG` stands for an arbitrary atomistic configuration, which is supported by OVITO.
+On Mac operating systems, the BDA is started as follows:
 
     /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
 
@@ -71,6 +71,8 @@ Note that the BDA script comes with a limited number of 0 K lattice parameters f
 If your potential is not among these, the lattice parameter has to be defined explicitly using the `-a` option.
  
 #### Example
+The BDA is distributed along with an application example in the `example` subfolder, which is also presented in the original [publication](http://dx.doi.org/10.1016/j.mex.2016.03.013). 
+It is the penny-shaped crack on a (010) plane in Fe modelled with the [Mendelev-II potential](http://www.tandfonline.com/doi/full/10.1080/14786430310001613264), click [here](http://dx.doi.org/10.1016/j.engfracmech.2015.03.028) for further details. 
 
 #### Citing the BDA
 If you used the BDA method to analyze your simulation results, please cite the BDA in your publications as follows:  
