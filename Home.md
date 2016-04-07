@@ -72,6 +72,16 @@ In the downloaded `example` folder, do the following to concatenate and unzip th
     $> cat example.chkpt.gz.part-* > example.chkpt.gz
     $> gunzip example.chkpt.gz
 
+Then run the BDA and start OVITO thereafter:
+
+    $> /path/to/ovito/bin/ovitos ~/bin/ovitos_bcc-defect-analysis_v2.py -c example.chkpt -b 0 0 0 -p Men-II
+    $> /path/to/ovito/bin/ovito example.chkpt.bda &
+
+To change the color scheme to the recommended color scheme for the BDA in OVITO, do the following:
+* enable the 'color coding' modifier in the modification pipeline on the right;
+* change the color scheme by selecting 'Load custom color map' in 'Color gradient:';
+* navigate to the image 'colorbar_cubehelix_0-6.png' in the root directory of the BDA repository;
+* adjust the range of the color map such that it contains the numbers from 0 to 6.
 
 #### Citing the BDA
 If you used the BDA method to analyze your simulation results, please cite the BDA in your publications as follows:  
