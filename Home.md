@@ -12,8 +12,13 @@ Developed and written by:
 In its current implementation, the BDA is a Python script that uses the scripting interface of OVITO (http://www.ovito.org).
 
 #### How to obtain the BDA
-    git clone
+    git clone https://github.com/jomoeller/bda.git
+
 #### System prerequisites
+The BDA Python script only needs OVITO to be installed on the system (may it be Linux or Mac OS X). 
+The current version of the BDA was tested with 
+* openSuSE 13.1 Linux
+* Mac OS X 10.10.5 Yosemite
 
 #### Compatibility with OVITO versions
 
