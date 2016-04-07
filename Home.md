@@ -22,17 +22,17 @@ I'm happy to receive your reports on how it works (or not) on other OS/distribut
 #### How to obtain the BDA
 The BDA script can be either directly downloaded from this GitHub repository or cloned to a local git repository by, e.g.:
 
-    git clone https://github.com/jomoeller/bda.git /path/to/bda
+    $> git clone https://github.com/jomoeller/bda.git /path/to/bda
 
 #### Using the BDA
 The usage of the BDA script is very simple. In the simplest case the BDA is invoked on Linux, as follows:  
 
-    /path/to/ovito/bin/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
+    $> /path/to/ovito/bin/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
 
 where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section on compatibility. Here, `CONFIG` stands for an arbitrary atomistic configuration, which is supported by OVITO.
 On Mac operating systems, the BDA is started as follows:
 
-    /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
+    $> /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
 
 The option `-c` (or `--config`) is the only argument that needs to be passed to the script. It can be either a single file or a list of files, e.g., `*.xyz`.
 
@@ -67,7 +67,11 @@ If your potential is not among these, the lattice parameter has to be defined ex
 The BDA is distributed along with an application example in the `example` subfolder, which is also presented in the original [publication](http://dx.doi.org/10.1016/j.mex.2016.03.013). 
 It is the penny-shaped crack on a (010) plane in Fe modelled with the [Mendelev-II potential](http://www.tandfonline.com/doi/full/10.1080/14786430310001613264), click [here](http://dx.doi.org/10.1016/j.engfracmech.2015.03.028) for further details. 
 
-After downloading the `example` folder, the 
+In the downloaded `example` folder, do the following to concatenate and unzip the example configuration:
+
+    $> cat example.chkpt.gz.part-* > example.chkpt.gz
+    $> gunzip example.chkpt.gz
+
 
 #### Citing the BDA
 If you used the BDA method to analyze your simulation results, please cite the BDA in your publications as follows:  
