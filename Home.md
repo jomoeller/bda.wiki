@@ -28,12 +28,14 @@ I would be very pleased if you report any compatibility problems!
     git clone https://github.com/jomoeller/bda.git /path/to/bda
 
 #### Using the BDA
-The usage of the BDA script is very simple. On Linux it is invoked, as follows:  
+The usage of the BDA script is very simple. In the simplest case the BDA is invoked on Linux, as follows:  
 
-    ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py
+    /path/to/ovito/bin/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
 
-where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section.
+where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section. Here, CONFIG stands for an arbitrary atomistic configuration, which is supported by OVITO.
+On Mac, the BDA is started as follows:
 
+    /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
 
 #### Example
 
