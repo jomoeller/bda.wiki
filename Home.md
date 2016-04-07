@@ -12,7 +12,7 @@ Developed and written by:
 In its current implementation, the BDA is a Python script that uses the scripting interface of OVITO (http://www.ovito.org).
 
 #### How to obtain the BDA
-
+    git clone
 #### System prerequisites
 
 #### Compatibility with OVITO versions
