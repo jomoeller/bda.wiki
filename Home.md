@@ -32,7 +32,7 @@ The usage of the BDA script is very simple. In the simplest case the BDA is invo
 where `CONFIG` stands for an arbitrary atomistic configuration, which is supported by OVITO.
 On Mac operating systems, the BDA is started as follows:
 
-    $> /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
+    $> /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis.py -c CONFIG
 
 The option `-c` (or `--config`) is the only argument that needs to be passed to the script. It can be either a single file or a list of files, e.g., `*.xyz`.
 
