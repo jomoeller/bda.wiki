@@ -63,7 +63,8 @@ A complete list of arguments is printed if the BDA script is invoked with the `-
     -k, --keep-unidentified
                         Keep unidentified and do no optimization loops
 
-Note that the BDA script comes with a limited number of 0 K lattice parameters for certain interatomic EAM potentials (`-p` options ... ). If your potential is not among these, the lattice parameter has to be defined explicitly using the `-a` option.
+Note that the BDA script comes with a limited number of 0 K lattice parameters for certain interatomic EAM potentials (`-p` options, i.e. the `Chiesa`, `Men-II`, `Chamati`, `Gordon`, `Marinica11`, `Rosato` potentials for Fe). If the configuration's filename contains one of these strings, the `-p` option is not needed.
+If your potential is not among these, the lattice parameter has to be defined explicitly using the `-a` option.
  
 #### Example
 
