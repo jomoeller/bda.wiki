@@ -42,22 +42,29 @@ The option `-c` (or `--config`) is the only argument that needs to be passed to 
 A complete list of arguments is printed if the BDA script is invoked with the `-h` or `--help` option:
 
     -c CONFIG [CONFIG ...], --config CONFIG [CONFIG ...]
-                        Atomistic configuration(s) in IMD format
+                        Atomistic configuration(s)
     
     -b X Y Z, --boundary-conditions X Y Z
                         Boundary conditions (0:free|1:periodic)
     
     -a LATTICE_PARAMETER, --lattice-parameter LATTICE_PARAMETER
                         BCC Lattice parameter
+    
     -p POTENTIAL, --potential POTENTIAL
-                        Potential
+                        Name of interatomic potential
+    
     -r BOUNDARY_REGION, --boundary-region BOUNDARY_REGION
                         Regions to cut away from non-periodic boundaries
                         (default: 5)
+    
     -i, --include-perfect
                         Include perfect lattice atoms in exported files
+    
     -k, --keep-unidentified
                         Keep unidentified and do no optimization loops
+
+Note that the BDA script comes with a limited number of 0 K lattice parameters for certain interatomic EAM potentials (`-p` options ... ). If your potential is not among these, the lattice parameter has to be defined explicitly using the `-a` option.
+ 
 #### Example
 
 #### Citing the BDA
