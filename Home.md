@@ -27,9 +27,9 @@ The BDA script can be either directly downloaded from this GitHub repository or 
 #### Using the BDA
 The usage of the BDA script is very simple. In the simplest case the BDA is invoked on Linux, as follows:  
 
-    $> /path/to/ovito/bin/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
+    $> /path/to/ovito/bin/ovitos /path/to/bda/ovitos_bcc-defect-analysis.py -c CONFIG
 
-where `vX` is either `v1` or `v2` depending on the installed OVITO version, see above section on compatibility. Here, `CONFIG` stands for an arbitrary atomistic configuration, which is supported by OVITO.
+where `CONFIG` stands for an arbitrary atomistic configuration, which is supported by OVITO.
 On Mac operating systems, the BDA is started as follows:
 
     $> /Applications/Ovito.app/Contents/MacOS/ovitos /path/to/bda/ovitos_bcc-defect-analysis_vX.py -c CONFIG
@@ -74,7 +74,7 @@ In the downloaded `example` folder, do the following to concatenate and unzip th
 
 Then run the BDA and start OVITO thereafter:
 
-    $> /path/to/ovito/bin/ovitos ~/bin/ovitos_bcc-defect-analysis_v2.py -c example.chkpt -b 0 0 0 -p Men-II
+    $> /path/to/ovito/bin/ovitos ~/bin/ovitos_bcc-defect-analysis.py -c example.chkpt -b 0 0 0 -p Men-II
     $> /path/to/ovito/bin/ovito example.chkpt.bda &
 
 To change the color scheme to the recommended color scheme for the BDA in OVITO, do the following:
