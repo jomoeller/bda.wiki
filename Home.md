@@ -43,8 +43,10 @@ A complete list of arguments is printed if the BDA script is invoked with the `-
 
     -c CONFIG [CONFIG ...], --config CONFIG [CONFIG ...]
                         Atomistic configuration(s) in IMD format
+    
     -b X Y Z, --boundary-conditions X Y Z
                         Boundary conditions (0:free|1:periodic)
+    
     -a LATTICE_PARAMETER, --lattice-parameter LATTICE_PARAMETER
                         BCC Lattice parameter
     -p POTENTIAL, --potential POTENTIAL
