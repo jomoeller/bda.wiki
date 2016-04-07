@@ -19,13 +19,6 @@ The current version of the BDA was tested with the following operating systems:
 
 I'm happy to receive your reports on how it works (or not) on other OS/distributions!
 
-#### Compatibility with OVITO versions
-Since there was a minor change in how the simulation box dimensions are accessed via the Python interface in OVITO version 2.6.0, two different versions of the BDA are available here:
-* Version 1.0 for OVITO versions earlier than 2.6.0
-* Version 2.0 for OVITO versions after 2.6.0
-
-I would be very pleased if you report any compatibility problems!
-
 #### How to obtain the BDA
 The BDA script can be either directly downloaded from this GitHub repository or cloned to a local git repository by, e.g.:
 
@@ -73,6 +66,8 @@ If your potential is not among these, the lattice parameter has to be defined ex
 #### Example
 The BDA is distributed along with an application example in the `example` subfolder, which is also presented in the original [publication](http://dx.doi.org/10.1016/j.mex.2016.03.013). 
 It is the penny-shaped crack on a (010) plane in Fe modelled with the [Mendelev-II potential](http://www.tandfonline.com/doi/full/10.1080/14786430310001613264), click [here](http://dx.doi.org/10.1016/j.engfracmech.2015.03.028) for further details. 
+
+After downloading the `example` folder, the 
 
 #### Citing the BDA
 If you used the BDA method to analyze your simulation results, please cite the BDA in your publications as follows:  
