@@ -23,6 +23,7 @@ I'm happy to receive your reports on how it works (or not) on other OS/distribut
 Since there was a minor change in how the simulation box dimensions are accessed via the Python interface in OVITO version 2.6.0, two different versions of the BDA are available here:
 * Version 1.0 for OVITO versions earlier than 2.6.0
 * Version 2.0 for OVITO versions after 2.6.0
+
 I would be very pleased if you report any compatibility problems!
 
 #### How to obtain the BDA
