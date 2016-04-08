@@ -74,7 +74,7 @@ In the downloaded `example` folder, do the following to concatenate and unzip th
 
 Then run the BDA and start OVITO thereafter:
 
-    $> /path/to/ovito/bin/ovitos ~/bin/ovitos_bcc-defect-analysis.py -c example.chkpt -b 0 0 0 -p Men-II
+    $> /path/to/ovito/bin/ovitos /path/to/bda/ovitos_bcc-defect-analysis.py -c example.chkpt -b 0 0 0 -p Men-II
     $> /path/to/ovito/bin/ovito example.chkpt.bda &
 
 To change the color scheme to the recommended color scheme for the BDA in OVITO, do the following:
